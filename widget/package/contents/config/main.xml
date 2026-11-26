@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="onlyLyricsMode" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="onlyLyricsDynamicColor" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="onlyLyricsShowClockWhenIdle" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="onlyLyricsShowClockOnPause" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="clockFormat" type="String">
+      <default>hh:mm am/pm&#10;ddd, MMM dd</default>
+    </entry>
+    <entry name="clockBaseFontSize" type="Int">
+      <default>32</default>
+    </entry>
+    <entry name="visualTheme" type="String">
+      <default>adaptive_glass</default>
+    </entry>
+    <entry name="desktopWidgetBg" type="String">
+      <default>transparent</default>
+    </entry>
+    <entry name="displayMode" type="String">
+      <default>multiline</default>
+    </entry>
+    <entry name="panelDisplayMode" type="String">
+      <default>singleline</default>
+    </entry>
+    <entry name="panelMaxWidth" type="Int">
+      <default>380</default>
+    </entry>
+    <entry name="panelMinWidth" type="Int">
+      <default>140</default>
+    </entry>
+    <entry name="panelExpanding" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="panelShowArt" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="panelShowIcon" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="panelClickAction" type="String">
+      <default>popup</default>
+    </entry>
+    <entry name="panelHideWhenIdle" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="showPlayerControls" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showAlbumArt" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showHeaderInfo" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showOffsetControls" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showSourceBadge" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showTranslationLine" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="clickLineToSeek" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="textAlignment" type="String">
+      <default>center</default>
+    </entry>
+    <entry name="verticalAlignment" type="String">
+      <default>middle</default>
+    </entry>
+    <entry name="autoSizeMode" type="String">
+      <default>manual</default>
+    </entry>
+    <entry name="maxAutoWidth" type="Int">
+      <default>680</default>
+    </entry>
+    <entry name="maxAutoHeight" type="Int">
+      <default>520</default>
+    </entry>
+    <entry name="fontFamily" type="String">
+      <default></default>
+    </entry>
+    <entry name="fontSize" type="Int">
+      <default>18</default>
+    </entry>
+    <entry name="panelFontSize" type="Int">
+      <default>13</default>
+    </entry>
+    <entry name="fontWeight" type="Int">
+      <default>700</default>
+    </entry>
+    <entry name="lineSpacing" type="Int">
+      <default>14</default>
+    </entry>
+    <entry name="contextLinesOpacity" type="Double">
+      <default>0.38</default>
+    </entry>
+    <entry name="customAccentColor" type="String">
+      <default>#8B5CF6</default>
+    </entry>
+    <entry name="useCustomAccent" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="cardOpacity" type="Double">
+      <default>0.78</default>
+    </entry>
+    <entry name="cornerRadius" type="Int">
+      <default>18</default>
+    </entry>
+  </group>
+
+  <group name="Effects">
+    <entry name="effectSmoothFocus" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="effectKaraokeSweep" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="effectAmbientGlow" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="effectFrostedBlur" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="effectReactivePulse" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="effectRealAudioReactive" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="effectFloatingParticles" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="effectMiniEqualizer" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="effectMarqueeScroll" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="effectInactiveBlur" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="effectNeonGlow" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="effectTextOutline" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="effectTextOutlineColor" type="String">
+      <default></default>
+    </entry>
+    <entry name="effectTextOutlineWidth" type="Int">
+      <default>2</default>
+    </entry>
+    <entry name="effectGlowIntensity" type="Double">
+      <default>0.75</default>
+    </entry>
+    <entry name="animationSpeed" type="Double">
+      <default>1.0</default>
+    </entry>
+  </group>
+
+  <group name="Sources">
+    <entry name="youtubeMode" type="String">
+      <default>smart</default>
+    </entry>
+    <entry name="preferredSubtitleLang" type="String">
+      <default>en</default>
+    </entry>
+    <entry name="translationLang" type="String">
+      <default></default>
+    </entry>
+    <entry name="enableLrclib" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableLocalFiles" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableEmbeddedTags" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableYouTubeCaptions" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableYouTubeSearchFallback" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="customLyricsDirs" type="String">
+      <default>~/Lyrics,~/Music/Lyrics,~/.lyrics</default>
+    </entry>
+    <entry name="playerPriority" type="String">
+      <default>auto</default>
+    </entry>
+    <entry name="ignoredPlayers" type="String">
+      <default></default>
+    </entry>
+    <entry name="globalOffsetMs" type="Int">
+      <default>0</default>
+    </entry>
+    <entry name="rememberPerTrackOffset" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="backendPort" type="Int">
+      <default>47321</default>
+    </entry>
+    <entry name="debugMode" type="Bool">
+      <default>false</default>
+    </entry>
+  </group>
+</kcfg>

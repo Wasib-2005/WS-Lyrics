@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=ws-lyrics Studio
+GenericName=Lock Screen Customizer
+Comment=Configure ws-lyrics Lock Screen wallpaper, clock, lyric layouts, effects, and audio visualizers
+Exec=ws-lyrics-studio
+Icon=ws-lyrics
+Terminal=false
+Categories=Settings;DesktopSettings;Qt;KDE;AudioVideo;
+Keywords=lockscreen;kscreenlocker;lyrics;visualizer;wallpaper;ws-lyrics;
+StartupWMClass=ws_lyrics_app.py

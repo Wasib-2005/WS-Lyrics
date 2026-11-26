@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Wasib"
+            }
+        ],
+        "Category": "Multimedia",
+        "Description": "Live synced song lyrics and YouTube subtitles with customizable themes and visual effects for KDE Plasma 6",
+        "EnabledByDefault": true,
+        "Icon": "ws-lyrics",
+        "Id": "dev.wslyrics.plasma",
+        "License": "GPL-3.0-or-later",
+        "Name": "ws-lyrics",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

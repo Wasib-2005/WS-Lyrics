@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Wasib"
+            }
+        ],
+        "Category": "Wallpaper",
+        "Description": "Interactive Lock Screen (Win+L) featuring Wallpaper, Custom Clock, Live Synced Lyrics & YouTube Captions, and Real-Time Audio Visualizer",
+        "Icon": "ws-lyrics",
+        "Id": "dev.wslyrics.lockscreen",
+        "License": "GPL-3.0-or-later",
+        "Name": "ws-lyrics Lock Screen",
+        "Version": "1.0.0"
+    },
+    "X-KDE-ParentApp": "org.kde.plasmashell"
+}

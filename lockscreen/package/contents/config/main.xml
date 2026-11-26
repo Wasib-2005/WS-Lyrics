@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <!-- Wallpaper Layer -->
+    <entry name="Image" type="String">
+      <default>/usr/share/wallpapers/Fedora/</default>
+    </entry>
+    <entry name="PreviewImage" type="String">
+      <default>null</default>
+    </entry>
+    <entry name="Color" type="Color">
+      <default>#0B0E17</default>
+    </entry>
+    <entry name="FillMode" type="Int">
+      <default>2</default>
+    </entry>
+    <entry name="WallpaperBlur" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="BlurRadius" type="Int">
+      <default>18</default>
+    </entry>
+    <entry name="BgDimming" type="Double">
+      <default>0.28</default>
+    </entry>
+    <entry name="ShowAlbumBackdrop" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="AlbumBackdropOpacity" type="Double">
+      <default>0.34</default>
+    </entry>
+
+    <!-- Clock Section -->
+    <entry name="ShowClock" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="ClockFormat" type="String">
+      <default>hh[84]:mm[84] am/pm[24]&#10;dddd[22], MMMM dd[22]</default>
+    </entry>
+    <entry name="ClockBaseSize" type="Int">
+      <default>64</default>
+    </entry>
+    <entry name="ClockAlignment" type="String">
+      <default>center</default>
+    </entry>
+    <entry name="ClockFontFamily" type="String">
+      <default></default>
+    </entry>
+    <entry name="ClockFontWeight" type="Int">
+      <default>700</default>
+    </entry>
+
+    <!-- Colors -->
+    <entry name="DynamicColors" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="CustomTextColor" type="String">
+      <default>#F8FAFC</default>
+    </entry>
+    <entry name="CustomAccentColor" type="String">
+      <default>#8B5CF6</default>
+    </entry>
+
+    <!-- Lyrics Section & Effects -->
+    <entry name="ShowLyrics" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="LyricsStyle" type="String">
+      <default>multiline</default>
+    </entry>
+    <entry name="LyricsFontSize" type="Int">
+      <default>26</default>
+    </entry>
+    <entry name="LyricsAlignment" type="String">
+      <default>center</default>
+    </entry>
+    <entry name="ShowTrackBadge" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="ShowTranslation" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="KaraokeSweep" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="LyricsCrossfade" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="LyricsEdgeFade" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="LyricsZoomFocus" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="LyricsDepthBlur" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="LyricsBassPulse" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="NeonGlow" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="TextOutline" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="TextOutlineColor" type="String">
+      <default></default>
+    </entry>
+    <entry name="TextOutlineWidth" type="Int">
+      <default>2</default>
+    </entry>
+    <entry name="LyricsBackdropOpacity" type="Double">
+      <default>0.18</default>
+    </entry>
+
+    <!-- Visualizer Section & Effects -->
+    <entry name="ShowVisualizer" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="VisualizerStyle" type="String">
+      <default>mirror</default>
+    </entry>
+    <entry name="VisualizerHeight" type="Int">
+      <default>96</default>
+    </entry>
+    <entry name="VisualizerBarCount" type="Int">
+      <default>28</default>
+    </entry>
+    <entry name="VisualizerBarRadius" type="Int">
+      <default>6</default>
+    </entry>
+    <entry name="VisualizerSensitivity" type="Double">
+      <default>1.2</default>
+    </entry>
+    <entry name="VisualizerGlow" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="VisualizerReflection" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="VisualizerHideIdle" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="VisualizerAlwaysListen" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="BackendPort" type="Int">
+      <default>47321</default>
+    </entry>
+    <entry name="IgnoredApps" type="String">
+      <default></default>
+    </entry>
+  </group>
+</kcfg>
