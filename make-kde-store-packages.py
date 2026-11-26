@@ -10,6 +10,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 
 ROOT = Path(__file__).resolve().parent
+LICENSE_PATH = ROOT / "LICENSE"
 PRODUCTS = (
     ("widget", "Plasma/Applet", "ws-lyrics-widget", ".plasmoid"),
     ("lockscreen", "Plasma/Wallpaper", "ws-lyrics-lockscreen", ".zip"),
@@ -28,6 +29,8 @@ def main() -> int:
     args = parser.parse_args()
     output_dir = args.output_dir.resolve()
     output_dir.mkdir(parents=True, exist_ok=True)
+    if not LICENSE_PATH.is_file():
+        raise SystemExit(f"Missing license file: {LICENSE_PATH}")
 
     product_ids: set[str] = set()
     for folder, expected_structure, archive_name, extension in PRODUCTS:
@@ -54,6 +57,7 @@ def main() -> int:
 
         archive_path = output_dir / f"{archive_name}-{version}{extension}"
         with ZipFile(archive_path, "w", compression=ZIP_DEFLATED) as archive:
+            archive.write(LICENSE_PATH, "LICENSE")
             for path in sorted(package_dir.rglob("*")):
                 relative_path = path.relative_to(package_dir)
                 if not path.is_file():

@@ -32,3 +32,7 @@ cd ../lockscreen && ./install.sh
 ```
 
 The lock-screen install script also installs **ws-lyrics Studio**. Studio is not a standalone KDE Store Software package; it is currently distributed with the lock-screen source installer.
+
+## License
+
+ws-lyrics is licensed under the GNU General Public License, version 3 or (at your option) any later version. See [LICENSE](LICENSE).
