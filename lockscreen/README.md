@@ -11,6 +11,8 @@ A native KDE Plasma 6 Lock Screen wallpaper plugin (`dev.wslyrics.lockscreen` fo
 
 Launch **ws-lyrics Studio** from your KDE Application Menu or terminal (`~/.local/bin/ws-lyrics-studio`) to customize every wallpaper, clock, lyric layout/effect, text outline, app filter, and visualizer style with a scaled live 1080p preview (including **Demo**, **Live Player**, and **No Lyrics / Idle** preview modes) plus one-click presets and safe `Win+L` previewing.
 
+The source installer creates a private Python environment for Studio and installs PySide6 into it, so Studio does not rely on PySide6 being installed for your system Python. The first install needs an internet connection to download PySide6 from PyPI.
+
 ## Install
 
 ```bash
@@ -26,7 +28,7 @@ The lock screen is a separate Plasma Wallpaper package (`dev.wslyrics.lockscreen
 python3 make-kde-store-packages.py
 ```
 
-Upload `dist/kde-store/ws-lyrics-lockscreen-1.0.0.zip` as its own Plasma wallpaper add-on product. This package currently includes an x86_64 Qt 6 bridge library; the Store archive is therefore not portable to other CPU architectures. The KDE Store package does not install ws-lyrics Studio; the source installer below does.
+Upload `dist/kde-store/ws-lyrics-lockscreen-1.0.1.zip` as its own Plasma wallpaper add-on product. This package currently includes an x86_64 Qt 6 bridge library; the Store archive is therefore not portable to other CPU architectures. The KDE Store package does not install ws-lyrics Studio; the source installer below does.
 
 Lock immediately with **Win+L** (`Super+L`) or preview safely without locking:
 

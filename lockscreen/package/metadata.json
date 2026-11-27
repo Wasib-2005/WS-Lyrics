@@ -12,7 +12,7 @@
         "Id": "dev.wslyrics.lockscreen",
         "License": "GPL-3.0-or-later",
         "Name": "ws-lyrics Lock Screen",
-        "Version": "1.0.0"
+        "Version": "1.0.1"
     },
     "X-KDE-ParentApp": "org.kde.plasmashell"
 }

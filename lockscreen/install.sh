@@ -13,6 +13,8 @@ LOCK_RC="${XDG_CONFIG_HOME:-$HOME/.config}/kscreenlockerrc"
 BACKUP_RC="${LOCK_RC}.wslyrics.bak"
 DATA_DIR="${XDG_DATA_HOME:-$HOME/.local/share}"
 STUDIO_SHARE="$DATA_DIR/ws-lyrics-studio"
+STUDIO_VENV="$STUDIO_SHARE/venv"
+STUDIO_PYTHON="$STUDIO_VENV/bin/python"
 STUDIO_BIN="$HOME/.local/bin/ws-lyrics-studio"
 STUDIO_DESKTOP="$DATA_DIR/applications/dev.wslyrics.studio.desktop"
 ICON_ROOT="$DATA_DIR/icons/hicolor"
@@ -45,6 +47,16 @@ echo "Building ws-lyrics Lock Screen C++ Qt6 bridge..."
 MOC_BIN="$(command -v moc-qt6 || echo /usr/lib64/qt6/libexec/moc)"
 if [[ ! -x "$MOC_BIN" ]]; then
     echo "ERROR: Qt6 moc not found (install qt6-qtbase-devel)." >&2
+    exit 1
+fi
+
+echo "Preparing ws-lyrics Studio's private Python environment..."
+if ! python3 -m venv "$STUDIO_VENV"; then
+    echo "ERROR: Could not create Studio's Python environment. Install Python 3 with venv support." >&2
+    exit 1
+fi
+if ! "$STUDIO_PYTHON" -m pip install --disable-pip-version-check 'PySide6>=6.6,<7'; then
+    echo "ERROR: Could not install PySide6 for ws-lyrics Studio. Check your internet connection and retry." >&2
     exit 1
 fi
 
@@ -143,7 +155,7 @@ mkdir -p "$STUDIO_SHARE" "$(dirname "$STUDIO_BIN")" "$(dirname "$STUDIO_DESKTOP"
 cp "$APP_SRC/ws_lyrics_app.py" "$APP_SRC/StudioWindow.qml" "$APP_SRC/ws-lyrics.png" "$STUDIO_SHARE/"
 chmod +x "$STUDIO_SHARE/ws_lyrics_app.py"
 
-python3 - "$PKG_DIR/contents/icons/ws-lyrics.png" "$ICON_ROOT" <<'PYEOF'
+"$STUDIO_PYTHON" - "$PKG_DIR/contents/icons/ws-lyrics.png" "$ICON_ROOT" <<'PYEOF'
 import sys
 from pathlib import Path
 from PySide6.QtCore import Qt
@@ -159,7 +171,7 @@ PYEOF
 
 cat > "$STUDIO_BIN" <<EOF
 #!/usr/bin/env bash
-exec python3 "$STUDIO_SHARE/ws_lyrics_app.py" "\$@"
+exec "$STUDIO_PYTHON" "$STUDIO_SHARE/ws_lyrics_app.py" "\$@"
 EOF
 chmod +x "$STUDIO_BIN"
 

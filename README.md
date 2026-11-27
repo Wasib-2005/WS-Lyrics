@@ -20,7 +20,7 @@ python3 make-kde-store-packages.py
 The script creates:
 
 - `dist/kde-store/ws-lyrics-widget-1.0.0.plasmoid`
-- `dist/kde-store/ws-lyrics-lockscreen-1.0.0.zip`
+- `dist/kde-store/ws-lyrics-lockscreen-1.0.1.zip`
 
 Upload each archive to its own KDE Store product page. Keep both products in this repository, but create and maintain two separate Store entries. The widget package is a Plasma 6 applet. The lock-screen package includes a compiled Qt 6 bridge library for x86_64 Linux, so its upload is currently architecture-specific.
 
@@ -32,6 +32,8 @@ cd ../lockscreen && ./install.sh
 ```
 
 The lock-screen install script also installs **ws-lyrics Studio**. Studio is not a standalone KDE Store Software package; it is currently distributed with the lock-screen source installer.
+
+See the [changelog](CHANGELOG.md) for release notes.
 
 ## License
 
